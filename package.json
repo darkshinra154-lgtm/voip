@@ -1,0 +1,22 @@
+{
+  "name": "@hiro/voip",
+  "version": "1.0.0",
+  "description": "HIROBOT WhatsApp VoIP library",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "peerDependencies": {
+    "baileys": "*"
+  }
+}
